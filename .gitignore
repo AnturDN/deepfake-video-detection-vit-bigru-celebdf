@@ -1,0 +1,25 @@
+
+data/*
+!data/README.md
+weights/*
+!weights/README.md
+processed_faces/
+*.npy
+*.pkl
+*.pth
+*.pt
+*.safetensors
+*.mp4
+*.avi
+*.mov
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# os / editor
+.DS_Store
+.vscode/
