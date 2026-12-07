@@ -14,7 +14,6 @@ class DeepfakeDetector(nn.Module):
         for param in self.vit.parameters():
             param.requires_grad = False
             
-        
         for param in self.vit.blocks[-2:].parameters():
             param.requires_grad = True
             
