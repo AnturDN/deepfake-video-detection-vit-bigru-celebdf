@@ -58,6 +58,7 @@ def process_video_for_demo(video_path, num_frames=15):
         face_rgb = np.transpose(face_rgb, (2, 0, 1))
         frames_tensor.append(face_rgb)
     cap.release()
+    
     if len(frames_tensor) == 0:
         return "Error: No face detected in the video."
     while len(frames_tensor) < num_frames:
