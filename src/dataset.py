@@ -43,7 +43,6 @@ class FastCelebDFDataset(Dataset):
         t = (t - self.mean) / self.std
         return t, self.labels[idx]
 
-# Datasets
 train_dataset = FastCelebDFDataset(train_paths, train_lbl, is_train=True)
 val_dataset   = FastCelebDFDataset(val_paths,   val_lbl,   is_train=False)
 test_dataset  = FastCelebDFDataset(test_paths,  test_lbl,  is_train=False)
