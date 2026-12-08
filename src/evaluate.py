@@ -1,4 +1,3 @@
-
 import numpy as np, torch
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -60,7 +59,6 @@ print(f"\n✅ Optimal Threshold found: {best_thresh:.2f} (instead of 0.50)")
 
 all_preds = (all_probs > best_thresh).astype(int)
 
-# Metrics
 acc      = accuracy_score(all_labels_eval, all_preds)
 auc_sc   = roc_auc_score(all_labels_eval, all_probs)
 bal_acc  = balanced_accuracy_score(all_labels_eval, all_preds)
