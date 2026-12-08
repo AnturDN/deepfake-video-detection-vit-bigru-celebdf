@@ -40,9 +40,6 @@ class FastCelebDFDataset(Dataset):
                 ))
             t = torch.stack(rotated)
 
-           
-
-        
         t = (t - self.mean) / self.std
         return t, self.labels[idx]
 
