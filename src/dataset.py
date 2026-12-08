@@ -17,7 +17,6 @@ class FastCelebDFDataset(Dataset):
 
     def __getitem__(self, idx):
         t = torch.from_numpy(np.load(self.tensor_paths[idx])).float() / 255.0
-
         
         if self.is_train:
             
@@ -47,7 +46,6 @@ train_dataset = FastCelebDFDataset(train_paths, train_lbl, is_train=True)
 val_dataset   = FastCelebDFDataset(val_paths,   val_lbl,   is_train=False)
 test_dataset  = FastCelebDFDataset(test_paths,  test_lbl,  is_train=False)
 
-# WeightedRandomSampler
 class_counts  = [train_lbl.count(0), train_lbl.count(1)]
 class_weights = [1.0 / class_counts[0], 1.0 / class_counts[1]]
 sample_weights = torch.tensor(
