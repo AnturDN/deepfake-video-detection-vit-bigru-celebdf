@@ -24,7 +24,6 @@ class FastCelebDFDataset(Dataset):
             if np.random.rand() > 0.5:
                  t = torch.flip(t, dims=[3])
 
-           
             angle = np.random.uniform(-10, 10)
             
             rotated = []
