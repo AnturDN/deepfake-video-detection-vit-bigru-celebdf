@@ -10,7 +10,6 @@ from model import DeepfakeDetector
 # Cell 6: Early Stopping
 import pickle
 
-
 def safe_save_model(model, path):
    
     state_dict_np = {k: v.cpu().numpy() for k, v in model.state_dict().items()}
@@ -95,7 +94,6 @@ def train_one_epoch(model, loader, criterion, optimizer, device, scaler):
 
         optimizer.zero_grad()
 
-   
         with torch.amp.autocast('cuda', enabled=(device.type == 'cuda')):
             outputs = model(videos)
             loss = criterion(outputs, labels_smooth)
@@ -151,7 +149,6 @@ print("✅ Training engine ready !")
 # Cell 10: Training Loop
 import sys, importlib
 
-
 for mod_name in ['torch._utils', 'torch._dynamo', 'torch._guards']:
     mod = importlib.import_module(mod_name)
     short = mod_name.split('.')[-1]
@@ -164,7 +161,6 @@ optimizer  = optim.AdamW(
     filter(lambda p: p.requires_grad, model.parameters()),
     lr=CFG.LR, weight_decay=CFG.WEIGHT_DECAY
 )
-
 
 scaler = torch.amp.GradScaler(enabled=(CFG.DEVICE.type == 'cuda'))
 
