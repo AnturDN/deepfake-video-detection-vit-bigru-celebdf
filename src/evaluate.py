@@ -79,7 +79,6 @@ print(f"\n  Classification Report:")
 print(classification_report(all_labels_eval, all_preds,
       target_names=["Real", "Fake"]))
 
-# Plots
 fig, axes = plt.subplots(1, 4, figsize=(24, 6))
 
 sns.heatmap(cm, annot=True, fmt='d', cmap='Blues',
