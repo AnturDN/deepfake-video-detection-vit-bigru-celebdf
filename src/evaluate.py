@@ -44,7 +44,6 @@ with torch.no_grad():
 all_probs       = np.array(all_probs)
 all_labels_eval = np.array(all_labels_eval)
 
-
 best_f1 = 0
 best_thresh = 0.5
 for t in np.arange(0.1, 0.9, 0.01):
