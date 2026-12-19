@@ -7,6 +7,7 @@ from config import CFG
 from model import DeepfakeDetector
 
 # Cell 6: Early Stopping
+
 import pickle
 
 def safe_save_model(model, path):
