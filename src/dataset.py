@@ -26,6 +26,7 @@ class FastCelebDFDataset(Dataset):
             angle = np.random.uniform(-10, 10)
             
             rotated = []
+            
             for f in range(t.shape[0]):
                 img = t[f].numpy()  
                 img = np.transpose(img, (1, 2, 0))  
