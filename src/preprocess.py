@@ -63,6 +63,7 @@ def process_video(video_path, num_frames=20):
 print("✅ Video preprocessing ready!")
 
 # Cell 8: Preprocess & Save
+
 SAVE_DIR = '/kaggle/working/processed_faces'
 os.makedirs(SAVE_DIR, exist_ok=True)
 
