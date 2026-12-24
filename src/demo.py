@@ -5,6 +5,7 @@ from model import DeepfakeDetector
 from train import safe_load_model
 
 # Cell 12: Interactive Demo
+
 import ipywidgets as widgets
 from IPython.display import display, clear_output
 
