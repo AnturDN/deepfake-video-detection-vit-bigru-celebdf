@@ -5,6 +5,7 @@ from tqdm.auto import tqdm
 from sklearn.metrics import (roc_auc_score, accuracy_score, confusion_matrix,
                              classification_report, roc_curve,
                              balanced_accuracy_score, f1_score)
+
 from config import CFG
 from model import DeepfakeDetector
 from train import safe_load_model
