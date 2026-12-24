@@ -54,6 +54,7 @@ class EarlyStopping:
             self.save_checkpoint(val_auc, model)
         elif score < self.best_score + self.delta:
             self.counter += 1
+           
             if self.verbose:
                 print(f'  EarlyStopping: {self.counter}/{self.patience}')
             if self.counter >= self.patience:
