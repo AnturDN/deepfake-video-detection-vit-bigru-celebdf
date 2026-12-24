@@ -17,6 +17,7 @@ try:
     import timm
     timm.create_model('vit_base_patch16_224', pretrained=False)
     print(f"✅ timm {timm.__version__} working!")
+  
 except Exception:
     os.system("pip install timm==0.9.16 -q")
     importlib.invalidate_caches()
